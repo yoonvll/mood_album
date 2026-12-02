@@ -2,28 +2,28 @@
   {
     "id": 1,
     "name": "힙해지고 싶을 때",
-    "description": "이어폰 하나로 분위기 바꾸기",
+    "description": "트는 순간, 이곳이 성수동 편집숍",
     "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/img_hip.png",
     "albums": [
       {
         "id": 1,
         "title": "brat",
         "artist": "Charli xcx",
-        "description": "2024년 발매. 연두색 커버와 함께 brat summer라는 유행어까지 만든 앨범이에요. 노래를 트는 순간 그 곳이 자라 매장이에요.",
+        "description": "연두색 커버와 함께 brat summer라는 유행어까지 만든 앨범. 연두색이 원래 이렇게 힙한 색이었나?",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_brat.png"
       },
       {
         "id": 2,
         "title": "24:26",
         "artist": "빈지노",
-        "description": "2012년 발매된 빈지노의 첫 솔로 앨범이에요. 제목은 24살부터 26살까지의 이야기를 뜻해서, 그 시절의 기록을 듣는 느낌이에요.",
+        "description": "2012년 발매된 빈지노의 첫 솔로 앨범. 지금 들어도 전혀 촌스럽지 않아요.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_2426.png"
       },
       {
         "id": 3,
         "title": "SWAG II",
         "artist": "Justin Bieber",
-        "description": "2025년 9월 발매. 두 달 전에 나온 SWAG의 후속 앨범이고, 발표 하루 만에 공개돼서 팬들을 놀라게 했어요. 그것마저 힙하다...",
+        "description": "딱히 뭘 하지 않아도 이 앨범 하나면 분위기 있는 사람이 된 기분.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_swag2.png"
       }
     ]
@@ -31,57 +31,57 @@
   {
     "id": 2,
     "name": "새벽 감성",
-    "description": "자려고 누웠는데 생각이 많아질 때",
+    "description": "오늘도 잠들긴 글른 사람들",
     "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/img_night.png",
     "albums": [
       {
         "id": 4,
         "title": "Happier Than Ever",
         "artist": "Billie Eilish",
-        "description": "세상의 모든 소음으로부터 떨어져서, 오로지 음악과만 함께 하고 싶은 새벽에 어울려요.",
+        "description": "빌리의 음색만이 조용히 방 안을 채우는 새벽.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_happierthanever.png"
       },
       {
         "id": 5,
         "title": "TEAM BABY",
         "artist": "검정치마",
-        "description": "2017년 5월 발매된 정규 3집이에요. 앨범 커버에는 부모님의 결혼식 사진이 쓰였다는 사실. 사랑 이야기로 가득해서 새벽에 들으면 괜히 마음이 울컥해요.",
+        "description": "사랑 노래가 듣고 싶은 새벽이라면. 앨범 커버에는 검정치마의 실제 부모님 결혼식 사진이 쓰였대요.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_teambaby.png"
       },
       {
         "id": 6,
         "title": "Sunset Season",
         "artist": "Conan Gray",
-        "description": "2018년 11월 발매된 데뷔 EP예요. 코난이 직접 쓴 5곡이 들어 있고, 방 안에서 혼자 듣기 좋은 몽환적인 분위기예요.",
+        "description": "한밤중에 혼자 산책하면서 듣고 싶은 앨범. 코난의 몽환적인 음색이 새벽 공기와 잘 어울려요.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_sunsetseason.png"
       }
     ]
   },
   {
     "id": 3,
-    "name": "혼자서도 연말을 따뜻하게",
-    "description": "혼자여도 캐럴은 크게",
+    "name": "올해 연말을 따뜻하게",
+    "description": "혼자여도 연말 분위기는 내야지",
     "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/img_xmas.png",
     "albums": [
       {
         "id": 7,
         "title": "4 ONLY",
         "artist": "이하이",
-        "description": "2021년 9월 발매된 정규 3집이에요. 5년 만에 나온 정규 앨범이고, 곡마다 다른 사랑의 모습을 담았어요. 혼자 있는 연말에도 이 음색과 함께라면 따뜻해져요.",
+        "description": "캐럴은 아니지만 이상하게 겨울이면 더 자주 찾게 되는 앨범. 혼자인 연말에도 이 앨범과 함께라면 따뜻해져요.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_4only.png"
       },
       {
         "id": 8,
         "title": "호두까기 인형",
         "artist": "차이코프스키 · 사이먼 래틀 & 베를린 필하모닉",
-        "description": "2010년 발매. 사이먼 래틀이 베를린 필하모닉과 녹음한 음반이고, 래틀의 첫 차이코프스키 녹음이에요. 연말에 틀기 좋은 최고의 클래식!",
+        "description": "캐럴 대신 연말 클래식은 어때요? 래틀과 베를린 필하모닉이 선사하는 최고의 연말 클래식!",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_thenutcracker.png"
       },
       {
         "id": 9,
         "title": "Everyday Is Christmas",
         "artist": "Sia",
-        "description": "2017년 11월 발매된 Sia의 첫 크리스마스 앨범이에요. 10곡이 모두 새로 쓴 캐럴이라, 연말 기분을 미리 당겨 줘요.",
+        "description": "크리스마스까지 기다릴 필요 있나요? 일단 틀고 연말 분위기부터 내봐요.",
         "img_src": "https://raw.githubusercontent.com/yoonvll/mood_album/main/cover_everydayischristmas.png"
       }
     ]
